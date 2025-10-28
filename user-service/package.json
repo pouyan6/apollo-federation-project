@@ -1,0 +1,16 @@
+{
+  "name": "user-microservices",
+  "version": "1.0.0",
+  "description": "USer microservices with Apollo Federation",
+  "scripts": {
+    "start": "node users-service.js"
+  },
+  "dependencies": {
+    "@apollo/subgraph": "^2.5.0",
+    "apollo-server": "^3.12.0",
+    "graphql": "^16.8.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "post-microservices",
+  "version": "1.0.0",
+  "description": "Post microservices with Apollo Federation",
+  "scripts": {
+    "start": "node posts-service.js"
+  },
+  "dependencies": {
+    "@apollo/subgraph": "^2.5.0",
+    "apollo-server": "^3.12.0",
+    "graphql": "^16.8.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}

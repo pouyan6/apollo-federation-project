@@ -1,0 +1,15 @@
+{
+  "name": "apollo-gateway",
+  "version": "1.0.0",
+  "description": "Apollo Federation Gateway ",
+  "scripts": {
+    "start": "node gateway.js"
+  },
+  "dependencies": {
+    "@apollo/gateway": "^2.5.0",
+    "apollo-server": "^3.12.0"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
